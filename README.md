@@ -6,7 +6,7 @@
 
 | 规范文档 | 适用范围 | 内容概要 |
 | --- | --- | --- |
-| [Annil 框架使用规范](annil-framework.md) | Annil 2.x 微信小程序项目 | 组件组织、类型约束、状态管理与 WXML 约定 |
+| [Annil 小程序开发规范](annil-mini-program-guidelines.md) | 基于 `annil` npm 包开发的微信小程序项目 | 跨项目通用的开发约束、任务路由与验证 |
 
 ## 规范引用
 
@@ -15,12 +15,12 @@
 git submodule add git@github.com:missannil/hry-docs.git docs/hry-docs
 ```
  
-2. 在项目根目录下的 `AGENTS.md` 中引用 Annil 框架使用规范。例如
+2. 在项目根目录下的 `AGENTS.md` 中引用 Annil 小程序开发规范。例如
 ```md AGENTS.md
 ## 通用规范
-- 本项目遵循 Annil 框架规范，详细约定见子模块本地文件：@docs/hry-docs/annil-framework.md
+- 本项目遵循 Annil 小程序开发规范，详细约定见子模块本地文件：@docs/hry-docs/annil-mini-program-guidelines.md
 ```
 
-> **兼容性提示**：@ 是主流 Agent 工具的按需加载语法。若所用工具不解析 @ 符号，请改用自然语言明确指示，例如：“当涉及 Annil 框架开发时，请使用工具读取 docs/hry-docs/annil-framework.md 文件并遵循其中的规范。”
+> **兼容性提示**：@ 是主流 Agent 工具的按需加载语法。若所用工具不解析 @ 符号，请改用自然语言明确指示，例如：“当涉及 Annil 小程序开发时，请使用工具读取 docs/hry-docs/annil-mini-program-guidelines.md 文件并遵循其中的规范。”
 
 > **注意**：克隆包含子模块的项目时，请使用 `git clone --recurse-submodules <仓库地址>`，或在克隆后执行 `git submodule update --init`，以确保规范文档被正确拉取到本地。
